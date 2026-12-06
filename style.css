@@ -1,0 +1,377 @@
+/* =========================================
+   LaundrLink — Tema Cokelat dan Krem
+   ========================================= */
+
+:root {
+    --brown-dark: #4B302A;
+    --brown: #8B6252;
+    --brown-light: #B58A73;
+    --cream: #FBF2E4;
+    --cream-dark: #F2E4D1;
+    --white: #FFFFFF;
+    --text: #4A342D;
+    --muted: #765F55;
+}
+
+/* =========================================
+   Latar dan teks utama
+   ========================================= */
+
+.stApp {
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+.stApp p,
+.stApp li,
+.stApp label {
+    color: var(--text);
+}
+
+/* Judul halaman */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stApp h6 {
+    color: var(--brown-dark) !important;
+}
+
+/* =========================================
+   Sidebar dan navigasi
+   ========================================= */
+
+section[data-testid="stSidebar"] {
+    background-color: var(--brown-dark);
+}
+
+/* Teks umum sidebar */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: var(--white);
+    font-size: 13px;
+}
+
+/* Logo dan nama aplikasi di atas Hello */
+section[data-testid="stSidebar"] .laundry-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 4px 0 15px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+section[data-testid="stSidebar"] .laundry-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    background-color: var(--cream);
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+section[data-testid="stSidebar"] .laundry-brand-name {
+    color: var(--white) !important;
+    font-size: 17px !important;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+/* Ukuran teks navigasi */
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: var(--cream);
+    border: 1px solid var(--cream-dark);
+    border-radius: 8px;
+    padding: 5px 8px;
+    margin-bottom: 4px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label p,
+section[data-testid="stSidebar"] div[role="radiogroup"] label span,
+section[data-testid="stSidebar"] div[role="radiogroup"] label div {
+    color: var(--text) !important;
+    font-size: 12px !important;
+    line-height: 1.25;
+}
+
+/* Menu yang sedang dipilih */
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background-color: var(--brown-light);
+    border-color: var(--brown-light);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) p,
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) span,
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) div {
+    color: var(--white) !important;
+}
+
+/* =========================================
+   Tombol
+   ========================================= */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: var(--brown);
+    color: var(--white) !important;
+    border: 1px solid var(--brown);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.stButton > button p,
+.stFormSubmitButton > button p,
+.stButton > button span,
+.stFormSubmitButton > button span {
+    color: var(--white) !important;
+    font-size: 13px;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: var(--brown-dark);
+    border-color: var(--brown-dark);
+    color: var(--white) !important;
+}
+
+/* Tombol sidebar, termasuk Keluar */
+section[data-testid="stSidebar"] .stButton > button {
+    background-color: var(--brown);
+    color: var(--white) !important;
+    border-color: var(--brown-light);
+    font-size: 12px;
+    padding: 7px 10px;
+}
+
+/* =========================================
+   Kartu metric
+   ========================================= */
+
+div[data-testid="stMetric"] {
+    background-color: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 12px;
+    padding: 14px;
+}
+
+div[data-testid="stMetric"] label,
+div[data-testid="stMetric"] label *,
+div[data-testid="stMetric"] [data-testid="stMetricLabel"],
+div[data-testid="stMetric"] [data-testid="stMetricValue"],
+div[data-testid="stMetric"] [data-testid="stMetricDelta"] {
+    color: var(--text) !important;
+}
+
+/* =========================================
+   Kartu/container dengan border Streamlit
+   ========================================= */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--white) !important;
+    border: 1px solid var(--cream-dark) !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+    margin-bottom: 12px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] h2,
+div[data-testid="stVerticalBlockBorderWrapper"] h3,
+div[data-testid="stVerticalBlockBorderWrapper"] h4 {
+    color: var(--brown-dark) !important;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] p,
+div[data-testid="stVerticalBlockBorderWrapper"] label {
+    color: var(--text) !important;
+}
+
+/* =========================================
+   Input teks, angka, dan area teks
+   ========================================= */
+
+div[data-testid="stTextInput"] input,
+div[data-testid="stNumberInput"] input,
+div[data-testid="stTextArea"] textarea {
+    background-color: var(--white);
+    color: var(--text) !important;
+    border: 1px solid var(--brown-light);
+    border-radius: 7px;
+}
+
+div[data-testid="stTextInput"] input::placeholder,
+div[data-testid="stNumberInput"] input::placeholder,
+div[data-testid="stTextArea"] textarea::placeholder {
+    color: var(--muted) !important;
+}
+
+div[data-testid="stTextInput"] label,
+div[data-testid="stNumberInput"] label,
+div[data-testid="stTextArea"] label,
+div[data-testid="stSelectbox"] label,
+div[data-testid="stFileUploader"] label {
+    color: var(--text) !important;
+}
+
+/* =========================================
+   Selectbox dan dropdown
+   ========================================= */
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background-color: var(--white);
+    color: var(--text);
+    border-color: var(--brown-light);
+    border-radius: 7px;
+}
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"] * {
+    color: var(--text);
+}
+
+div[role="listbox"],
+div[role="option"] {
+    background-color: var(--white);
+    color: var(--text);
+}
+
+/* =========================================
+   Checkbox dan radio halaman utama
+   ========================================= */
+
+.stApp div[data-testid="stCheckbox"] label,
+.stApp div[role="radiogroup"] label {
+    color: var(--text);
+}
+
+/* =========================================
+   Tabel
+   ========================================= */
+
+div[data-testid="stDataFrame"],
+div[data-testid="stTable"] {
+    background-color: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 10px;
+}
+
+/* =========================================
+   Form
+   ========================================= */
+
+div[data-testid="stForm"] {
+    background-color: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+/* =========================================
+   Expander
+   ========================================= */
+
+div[data-testid="stExpander"] {
+    background-color: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-radius: 10px;
+}
+
+div[data-testid="stExpander"] summary,
+div[data-testid="stExpander"] summary span {
+    color: var(--text) !important;
+}
+
+/* =========================================
+   Notifikasi
+   ========================================= */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    color: var(--text) !important;
+}
+
+/* =========================================
+   Garis, teks sekunder, dan tautan
+   ========================================= */
+
+hr {
+    border-color: var(--cream-dark);
+}
+
+small,
+.stCaption,
+div[data-testid="stCaptionContainer"] {
+    color: var(--muted) !important;
+}
+
+.stApp a {
+    color: var(--brown);
+}
+
+.stApp a:hover {
+    color: var(--brown-dark);
+}
+
+/* =========================================
+   File uploader
+   ========================================= */
+
+div[data-testid="stFileUploader"] {
+    background-color: var(--white);
+    border: 1px dashed var(--brown-light);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+div[data-testid="stFileUploader"] * {
+    color: var(--text);
+}
+
+/* =========================================
+   Hilangkan logo footer jika menggunakan class ini
+   ========================================= */
+
+.laundry-footer,
+.laundry-brand-footer {
+    display: none !important;
+}
+
+/* Logo di atas sapaan pengguna pada sidebar */
+.laundry-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 14px 0;
+}
+
+.laundry-logo {
+    font-size: 25px;
+    line-height: 1;
+}
+
+.laundry-brand-name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Perkecil tulisan menu navigasi sidebar */
+section[data-testid="stSidebar"] div[role="radiogroup"] label p {
+    font-size: 14px !important;
+}
+
+/* Perkecil teks sapaan dan teks sidebar */
+section[data-testid="stSidebar"] p {
+    font-size: 14px;
+}
